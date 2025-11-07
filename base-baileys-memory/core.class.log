@@ -1,0 +1,95 @@
+[handleMsg]:  {
+  key: {
+    remoteJid: '51927953033@s.whatsapp.net',
+    fromMe: false,
+    id: '3F22475F9A5D061D611F',
+    participant: undefined
+  },
+  messageTimestamp: 1762537164,
+  pushName: 'JEY8',
+  broadcast: false,
+  message: Message {
+    extendedTextMessage: ExtendedTextMessage { text: 'sdasd', contextInfo: [ContextInfo] },
+    messageContextInfo: MessageContextInfo {
+      deviceListMetadata: [DeviceListMetadata],
+      deviceListMetadataVersion: 2
+    }
+  },
+  body: 'sdasd',
+  from: '51927953033'
+}
+[QUEUE_SE_ENVIO]:  {
+  ref: 'ans_de588ecb-6e26-4a9d-9c69-bbde5ef7a175',
+  keyword: 'key_62bb262f-d649-4459-a4f3-9d983839ca68',
+  answer: '👋 Bienvenido(a) al bot de AHORA NACIÓN *BASE CALLAO*. Nuestro compromiso es contigo y con el futuro.\n' +
+    '¿Quieres conocer cómo sumarte a nuestro movimiento?',
+  options: {
+    media: null,
+    buttons: [],
+    capture: false,
+    child: null,
+    delay: 0,
+    idle: null,
+    ref: null,
+    nested: [],
+    keyword: {},
+    callback: false
+  },
+  refSerialize: '2b6b928db56dc09eb1f940e8abb1165f'
+}
+[QUEUE_SE_ENVIO]:  {
+  ref: 'ans_3905e73e-68b3-4498-8499-960a56a58492',
+  keyword: 'ans_de588ecb-6e26-4a9d-9c69-bbde5ef7a175',
+  answer: ' ',
+  options: {
+    media: 'C:\\Users\\JEYSON\\Videos\\BOT-AHORANACION\\base-baileys-memory/img/inicio.jpg',
+    buttons: [],
+    capture: false,
+    child: null,
+    delay: 0,
+    idle: null,
+    ref: null,
+    nested: [],
+    keyword: {},
+    callback: false
+  },
+  refSerialize: 'f130c433e8ca300efbea6c0c9b7ac52a'
+}
+[QUEUE_SE_ENVIO]:  {
+  ref: 'ans_411bf142-e852-49f0-937c-b1daf4a58af2',
+  keyword: 'ans_3905e73e-68b3-4498-8499-960a56a58492',
+  answer: '__call_action__',
+  options: {
+    media: null,
+    buttons: [],
+    capture: false,
+    child: null,
+    delay: 0,
+    idle: null,
+    ref: null,
+    nested: [],
+    keyword: {},
+    callback: true
+  },
+  refSerialize: 'a39d1780153420662a07dc797e481640'
+}
+[handleMsg]:  {
+  key: {
+    remoteJid: '51927953033@s.whatsapp.net',
+    fromMe: false,
+    id: '3F31D8027C0DD92435CE',
+    participant: undefined
+  },
+  messageTimestamp: 1762537168,
+  pushName: 'JEY8',
+  broadcast: false,
+  message: Message {
+    extendedTextMessage: ExtendedTextMessage { text: '5', contextInfo: [ContextInfo] },
+    messageContextInfo: MessageContextInfo {
+      deviceListMetadata: [DeviceListMetadata],
+      deviceListMetadataVersion: 2
+    }
+  },
+  body: '5',
+  from: '51927953033'
+}
